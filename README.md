@@ -1,3 +1,45 @@
+# Brief summary
+
+This is my practice resume. It should be a fully built site with login/singup features. It is built with React and Vite.
+
+
+# Content
+
+Frontend--
+
+Set up as Routes-
+
+Home page:
+
+It should be a login/signup page with inputs and a button to sumbit information. It should be set up as a login page to start with a signup button somewhere on the component. 
+
+Resume Home Page:
+
+It should have a nav bar with buttons named About Me, Contact, and Resume. It should have my picture and a brief introduction of myself.
+
+About Me Page:
+
+It should have a paragraph or two about myself.
+
+Contact Page:
+
+It should have places where you can contact me. Using links to take you to those websites if necessary.
+
+Resume Page:
+
+It should have all the information laid out with h1s and paragraphs detailing my experience with that specific employer. It should have some of my most noteable skills listed under my picture.
+
+
+Backend--
+
+Should store the signup information in the database.
+Should compare the login information with accounts stored in the database
+
+
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
